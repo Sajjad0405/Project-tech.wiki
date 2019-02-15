@@ -86,6 +86,26 @@ De hoofdkleuren waarvan lexa.nl veel gebruik van maakt zijn vooral oranje, paars
 Lexa maakt gebruik van een dating coach "Lara". Zo probeert lexa haar gebruikers heel persoonlijk te leren kennen en hen te helpen met het vinden van een perfecte match. 
 
 
+***
+
+## User Actions
+
+- Man zoekt vrouw
+
+- Man zoekt man
+
+- Vrouw looking for man
+
+- Vrouw looking for vrouw
+
+## User Interactions
+
+- Registreren
+- Inloggen
+- Foto's uploaden
+- Chatten
+- Zoeken
+
 ## Stylesheet
 
 ![Style sheet](https://github.com/Sajjad0405/Project-tech/blob/master/Images/Stylesheet.png)
