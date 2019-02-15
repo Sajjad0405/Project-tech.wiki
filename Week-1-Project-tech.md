@@ -66,7 +66,7 @@ Happn probeert ook voornamelijk de doelstelling zo duidelijk mogelijk te houden 
 
 ## Lexa
 
-![Lexa](https://github.com/Sajjad0405/Project-tech/blob/master/Images/Happn.png)
+![Lexa](https://github.com/Sajjad0405/Project-tech/blob/master/Images/Lexa.png)
 
 ### Beschrijving
 
