@@ -8,6 +8,7 @@
 
 
 #### Gekozen job story: When I find someone attractive on the website, I want to be able to view the profile of that person, so that I can get to know the interests of that person in more detail.
+Hiermee bedoel ik dat ik de interesses en hobbys van een bepaald persoon beter leer kennen. 
 
 ## Sitemap
 
